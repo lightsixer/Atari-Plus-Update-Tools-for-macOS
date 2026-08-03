@@ -4,7 +4,7 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 **DISCLAIMER:** *This software is considered beta and is experimental.  While efforts have been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your console, including potential data loss or an inoperable console device.*
 
-The macOS build of the Atari+ Update Tools is distributed as a standard disk image containing a signed and notarized app bundle that is easy to install and run on macOS.  The build uses universal binaries and should run on both Apple Silicon and Intel-based Mac hardware.  However it requires at least macOS 11 (Big Sur).  The app comes in Atari 7800+ and Atari 2600+ Pac-Man Edition versions.  
+The macOS build of the Atari+ Update Tool is distributed as a standard disk image containing a notarized app bundle that is easy to install and run on macOS.  The build uses universal binaries and should run on both Apple Silicon and Intel-based Mac hardware.  However it requires at least macOS 11 (Big Sur).  The app comes in Atari 7800+ and Atari 2600+ Pac-Man Edition versions.  
 
 **NOTE:** *No update tool is provided for the original Atari 2600+ on macOS, due to an incompatibility between the 2600+ dumper chip and macOS.*
 
@@ -28,7 +28,7 @@ You will need a good USB cable to successfully perform the firmware update of yo
 
 **NOTE:** *The update tool software uses USB hotplug detection and will let you know when it sees your device via messages, UI color changes, and enabling the Update button.  If you are following the correct procedure but the software is not seeing your device, suspect the USB cable and try a different one.*
 
-Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the App and follow the procedure for your specific console version.
+Connect your Atari+ console to your computer via USB, ensuring the USB cable is fully inserted at both ends for good contact.  Run the App bundle appropriate for your device and follow the procedure for your specific console version.
 
 ---
 
