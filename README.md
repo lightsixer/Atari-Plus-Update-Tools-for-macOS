@@ -15,10 +15,11 @@ The macOS build of the Atari+ Update Tool is distributed as a standard disk imag
 
 ### Installing and Running the App ###
 
-Installation is simple.  Open the downloaded disk image (.dmg) file.  Drag and drop the Update Tool app to the Applications folder.  You should now be able to find and launch the update tool in your app launcher.
+Installation is simple.  Open the downloaded disk image (.dmg) file.  Drag and drop the Update Tool app to the Applications folder.  
 
 ![DMG Install](img/dmg.jpg)
 
+You should now be able to find and launch the update tool in Launchpad or in your Applications folder.
 
 ## Performing firmware updates with the Atari+ Update Tool for macOS ##
 
@@ -50,7 +51,7 @@ Connection success:
 
 ![Dumper Connected Screen](img/screen-7800-02.jpg)
 
-To update the Dumper, click the green Update button.  The process only takes a few seconds and you should see visible progress via the green progress bar.  Upon successful Dumper update a popup will instruct you to Power off the console.  Turn off your console now.
+To update the Dumper, click the green Update button.  The process only takes a few seconds and you should see visible progress via the blue progress bar.  Upon successful Dumper update, a popup will instruct you to Power off the console.  Turn off your console now.
 
 ![Dumper Success - Power Off Console](img/screen-7800-03.jpg)
 
@@ -66,11 +67,11 @@ Connection success:
 
 ![System Connected Screen](img/screen-7800-05.jpg)
 
-To update the System, click the green Update button.  The process will take a minute or two, and you will see activity output in the messages view and progress via the green progress bar.  Upon successful System update the Notification bar will turn green with a success message.  At this point the firmware upgrade is complete.  You may power off and disconnect the device.
+To update the System, click the green Update button.  The process will take a minute or two, and you will see activity output in the messages view and progress via the blue progress bar.  Upon successful System update the Notification bar will turn green with a success message.  At this point the firmware upgrade is complete.  You may power off and disconnect the device.
 
 ![System Success Screen](img/screen-7800-06.jpg)
 
-The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
+The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
 
@@ -94,7 +95,7 @@ Connection success:
 
 ![Dumper Connected Screen](img/screen-PME-02.jpg)
 
-To update the Dumper, click the green Update button.  The process only takes a few seconds and you should see visible progress via the green progress bar.  Upon successful Dumper update a popup will instruct you to Power off the console.  Turn off your console now.
+To update the Dumper, click the green Update button.  The process only takes a few seconds and you should see visible progress via the blue progress bar.  Upon successful Dumper update, a popup will instruct you to Power off the console.  Turn off your console now.
 
 ![Dumper Success - Power Off Console](img/screen-PME-03.jpg)
 
@@ -110,11 +111,11 @@ Connection success:
 
 ![System Connected Screen](img/screen-PME-05.jpg)
 
-To update the System, click the green Update button.  The process will take a minute or two, and you will see activity output in the messages view and progress via the green progress bar.  Upon successful System update the Notification bar will turn green with a success message.  At this point the firmware upgrade is complete.  You may power off and disconnect the device.
+To update the System, click the green Update button.  The process will take a minute or two, and you will see activity output in the messages view and progress via the blue progress bar.  Upon successful System update the Notification bar will turn green with a success message.  At this point the firmware upgrade is complete.  You may power off and disconnect the device.
 
 ![System Success Screen](img/screen-PME-06.jpg)
 
-The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
+The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a Red Notification bar indicating a failure.
 
