@@ -125,6 +125,8 @@ The "Update Again" button may also appear if the update procedure fails for some
 
 ---
 
-*Images and text copyright 2026 by lightsixer.*
+*Images and text Copyright &copy; 2026 by lightsixer.*
+
+*Atari&reg; and the Atari logo are trademarks of Atari Interactive, Inc.*
 
 
