@@ -6,9 +6,9 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 The Mac build of the Atari+ Update Tool is distributed as a standard disk image containing a notarized app bundle that is easy to install and run on modern macOS.  The build uses universal binaries and should run on both Apple Silicon and Intel-based Mac hardware.  However it requires at least macOS 11 (Big Sur).  The app comes in Atari 7800+ and Atari 2600+ Pac-Man Edition versions.  
 
-**NOTE:** *No update tool is provided for the original Atari 2600+ on macOS, due to an incompatibility between the 2600+ dumper chip and macOS.*
+**NOTE:** *No update tool is provided for the original Atari 2600+ on macOS, due to an incompatibility between the 2600+ Dumper chip and macOS.*
 
-For older/unsupported Intel Mac computers, you may be able to try using the Linux-based bootable Live USB version:
+For older/unsupported Intel Mac computers, you may be able to try using the Linux-based bootable Live USB image:
 
 [Atari+ Firmware Update Tool Live USB](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Linux/tree/main#live-usb)
 
@@ -45,11 +45,11 @@ You will see a screen instructing you how to connect the Dumper for updating.
 
 ![Connect Dumper Screen](img/screen-7800-01.jpg)
 
-Hold down the *Select* button and press the *Power* button.  Continue holding the *Select* button (for about 3-5 seconds) until the UI detects the Dumper device.  You will see updated messages and the Notification bar will turn green.  The Update button will also now be enabled.  You can now release the *Select* button.  If the software does not detect your console, check the USB cable connection or try a different one.
+Hold down the *Select* button and press the *Power* button.  Continue holding the *Select* button (for about 3-5 seconds) until the UI detects the Dumper device.  You will see updated messages and the Notification bar will turn green.  The Update button will also now be enabled.  You can now release the *Select* button.  If the software does not detect your console, check the USB cable, connection or try a different cable.
 
 ![Console Dumper Connect](img/console-7800-01.jpg)
 
-**NOTE:** *If you are using a MacBook you will be prompted to allow a new USB device to connect.  You must click Allow to proceed, and depending on which step you are on, you will need to do so within a few seconds to avoid connection timeouts.*
+**NOTE:** *If you are using a MacBook you will be prompted at times to allow a new USB device to connect.  You must click Allow to proceed, and depending on which step you are on, you will need to do so within a few seconds to avoid connection timeouts.*
 
 ![Allow USB Prompt](img/allow-usb.jpg)
 
@@ -77,7 +77,7 @@ To update the System, click the green Update button.  The process will take a mi
 
 ![System Success Screen](img/screen-7800-06.jpg)
 
-The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
+The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using the red window close (X) decoration.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a red Notification bar indicating a failure.
 
@@ -89,11 +89,11 @@ You will see a screen instructing you how to connect the Dumper for updating.
 
 ![Connect Dumper Screen](img/screen-PME-01.jpg)
 
-**Make sure the TV Type switch is set to B&W.**  Hold down the *Select* switch and flip the *Power* switch on.  Continue holding the *Select* switch (for about 3-5 seconds) until the UI detects the Dumper device.  You will see updated messages and the Notification bar will turn green.  The Update button will also now be enabled.  You can now release the *Select* switch.  If the software does not detect your console, check the USB connection cable or try a different cable.
+**Make sure the TV Type switch is set to B&W.**  Hold down the *Select* switch and flip the *Power* switch on.  Continue holding the *Select* switch (for about 3-5 seconds) until the UI detects the Dumper device.  You will see updated messages and the Notification bar will turn green.  The Update button will also now be enabled.  You can now release the *Select* switch.  If the software does not detect your console, check the USB cable, connection or try a different cable.
 
 ![Console Dumper Connect](img/console-PME-01.jpg)
 
-**NOTE:** *If you are using a MacBook you will be prompted to allow a new USB device to connect.  You must click Allow to proceed, and depending on which step you are you will need to do so within a few seconds to avoid timeouts.*
+**NOTE:** *If you are using a MacBook you will be prompted at times to allow a new USB device to connect.  You must click Allow to proceed, and depending on which step you are on, you will need to do so within a few seconds to avoid timeouts.*
 
 ![Allow USB Prompt](img/allow-usb.jpg)
 
@@ -121,7 +121,7 @@ To update the System, click the green Update button.  The process will take a mi
 
 ![System Success Screen](img/screen-PME-06.jpg)
 
-The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using red window close button.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
+The Update button becomes a blue "Update Again" button.  Generally you may now simply exit the program, by pressing Cmd-Q, or using the red window close (X) decoration.  The application is designed to actively prevent you from closing it during critical firmware write operations, but should be responsive to exit signals otherwise.
 
 The "Update Again" button may also appear if the update procedure fails for some reason, and you should see error text in the messages view and a red Notification bar indicating a failure.
 
@@ -134,4 +134,6 @@ The "Update Again" button may also appear if the update procedure fails for some
 *Atari&reg; and the Atari logo are trademarks of Atari Interactive, Inc.*
 
 *Pac-Man&reg; and the Pac-Man logo are trademarks of Bandai Namco Entertainment Inc.*
+
+*All other trademarks are the property of their respective owners.*
 
