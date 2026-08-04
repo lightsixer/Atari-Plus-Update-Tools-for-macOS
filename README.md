@@ -8,8 +8,12 @@ The macOS build of the Atari+ Update Tool is distributed as a standard disk imag
 
 **NOTE:** *No update tool is provided for the original Atari 2600+ on macOS, due to an incompatibility between the 2600+ dumper chip and macOS.*
 
+For older/unsupported Intel Mac computers, you may be able to try using the Linux-based bootable Live USB version:
+
+[Atari+ Firmware Update Tool Live USB](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Linux/tree/main#live-usb)
+
 ## Table of Contents
-* [Jump to Installation](#installing-and-running-the-app)
+* [Installation](#installing-and-running-the-app)
 * [Jump to 7800+ Update Instructions](#updating-the-atari-7800)
 * [Jump to 2600+ Pac-Man Edition Update Instructions](#updating-the-atari-2600-pac-man-edition)
 
