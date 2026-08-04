@@ -131,4 +131,5 @@ The "Update Again" button may also appear if the update procedure fails for some
 
 *Atari&reg; and the Atari logo are trademarks of Atari Interactive, Inc.*
 
+*Pac-Man&reg; and the Pac-Man logo are trademarks of Bandai Namco Entertainment Inc.*
 
