@@ -4,7 +4,7 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 **DISCLAIMER:** *This software is considered beta and is experimental.  While effort has been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your Atari+ console, including potential data loss or an inoperable console device.*
 
-The macOS build of the Atari+ Update Tool is distributed as a standard disk image containing a notarized app bundle that is easy to install and run on macOS.  The build uses universal binaries and should run on both Apple Silicon and Intel-based Mac hardware.  However it requires at least macOS 11 (Big Sur).  The app comes in Atari 7800+ and Atari 2600+ Pac-Man Edition versions.  
+The Mac build of the Atari+ Update Tool is distributed as a standard disk image containing a notarized app bundle that is easy to install and run on modern macOS.  The build uses universal binaries and should run on both Apple Silicon and Intel-based Mac hardware.  However it requires at least macOS 11 (Big Sur).  The app comes in Atari 7800+ and Atari 2600+ Pac-Man Edition versions.  
 
 **NOTE:** *No update tool is provided for the original Atari 2600+ on macOS, due to an incompatibility between the 2600+ dumper chip and macOS.*
 
