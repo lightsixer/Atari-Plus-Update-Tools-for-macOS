@@ -6,7 +6,7 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 [Atari+ Firmware Update Tool for Linux](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Linux)
 
-[Atari+ Firmware Update Tool for Windows](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Windows)
+[Atari+ Firmware Custom Update Tool for Windows](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Windows)
 
 
 **DISCLAIMER:** *This software is considered beta and is experimental.  While effort has been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your Atari+ console, including potential data loss or an inoperable console device.*
